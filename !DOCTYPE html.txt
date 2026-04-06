@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landmark Family Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Landmark Family Restaurant</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Welcome!</h2>
+  <p>Enjoy delicious North Indian cuisine, Biryani, Mandi, Chinese, Kebabs, Shawarma, Irani Chai and more!</p>
+  <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg" alt="Delicious Food" style="width:100%; max-width:600px; border-radius:8px;">
+</main>
+
+<footer>
+  <p>&copy; 2026 Landmark Family Restaurant, Hyderabad</p>
+</footer>
+</body>
+</html>
